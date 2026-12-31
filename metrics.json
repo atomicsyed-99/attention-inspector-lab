@@ -1,0 +1,230 @@
+{
+  "lookup": {
+    "cases": 48,
+    "conflicting": false,
+    "mean_absolute_error_from_original": {
+      "uniform": 20.5286,
+      "attention": 0.56,
+      "exact": 0.0
+    },
+    "top_key_match": 48,
+    "exact_abstentions": 0,
+    "example": [
+      {
+        "sku": 4,
+        "price": 24,
+        "weight": 0.00341
+      },
+      {
+        "sku": 5,
+        "price": 78,
+        "weight": 0.00341
+      },
+      {
+        "sku": 2,
+        "price": 39,
+        "weight": 0.97613
+      },
+      {
+        "sku": 1,
+        "price": 27,
+        "weight": 0.00341
+      },
+      {
+        "sku": 6,
+        "price": 28,
+        "weight": 0.00341
+      },
+      {
+        "sku": 7,
+        "price": 14,
+        "weight": 0.00341
+      },
+      {
+        "sku": 3,
+        "price": 94,
+        "weight": 0.00341
+      },
+      {
+        "sku": 0,
+        "price": 17,
+        "weight": 0.00341
+      }
+    ]
+  },
+  "conflict_stress": {
+    "cases": 48,
+    "conflicting": true,
+    "mean_absolute_error_from_original": {
+      "uniform": 18.9074,
+      "attention": 19.7173,
+      "exact": null
+    },
+    "top_key_match": 48,
+    "exact_abstentions": 48,
+    "example": [
+      {
+        "sku": 1,
+        "price": 21,
+        "weight": 0.00173
+      },
+      {
+        "sku": 3,
+        "price": 35,
+        "weight": 0.00173
+      },
+      {
+        "sku": 7,
+        "price": 75,
+        "weight": 0.00173
+      },
+      {
+        "sku": 2,
+        "price": 17,
+        "weight": 0.00173
+      },
+      {
+        "sku": 0,
+        "price": 86,
+        "weight": 0.00173
+      },
+      {
+        "sku": 6,
+        "price": 34,
+        "weight": 0.00173
+      },
+      {
+        "sku": 4,
+        "price": 74,
+        "weight": 0.49396
+      },
+      {
+        "sku": 5,
+        "price": 13,
+        "weight": 0.00173
+      },
+      {
+        "sku": 4,
+        "price": 114,
+        "weight": 0.49396
+      }
+    ]
+  },
+  "saturation": {
+    "4": {
+      "unscaled_mean_peak": 0.4639,
+      "scaled_mean_peak": 0.2555
+    },
+    "16": {
+      "unscaled_mean_peak": 0.7151,
+      "scaled_mean_peak": 0.2481
+    },
+    "64": {
+      "unscaled_mean_peak": 0.8739,
+      "scaled_mean_peak": 0.2432
+    },
+    "256": {
+      "unscaled_mean_peak": 0.9001,
+      "scaled_mean_peak": 0.2429
+    }
+  },
+  "causal": {
+    "causal_prefix_delta": 0.0,
+    "unmasked_prefix_delta": 120.0,
+    "mask_weights": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ],
+      [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    ]
+  },
+  "heads": {
+    "output": [
+      [
+        0.80222,
+        0.19778,
+        1.78857,
+        0.21143
+      ],
+      [
+        0.49651,
+        0.50349,
+        0.05741,
+        1.94259
+      ],
+      [
+        0.80222,
+        0.19778,
+        0.05741,
+        1.94259
+      ]
+    ],
+    "head_weights": [
+      [
+        [
+          0.40111,
+          0.19778,
+          0.40111
+        ],
+        [
+          0.24826,
+          0.50349,
+          0.24826
+        ],
+        [
+          0.40111,
+          0.19778,
+          0.40111
+        ]
+      ],
+      [
+        [
+          0.89429,
+          0.05286,
+          0.05286
+        ],
+        [
+          0.0287,
+          0.48565,
+          0.48565
+        ],
+        [
+          0.0287,
+          0.48565,
+          0.48565
+        ]
+      ]
+    ],
+    "position_encoding": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.84147098,
+        0.54030231,
+        0.00999983,
+        0.99995
+      ],
+      [
+        0.90929743,
+        -0.41614684,
+        0.01999867,
+        0.99980001
+      ]
+    ]
+  }
+}

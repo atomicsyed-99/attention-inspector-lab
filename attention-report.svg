@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
+<rect width="760" height="330" rx="16" fill="#102238"/>
+<g font-family="system-ui, sans-serif" fill="#edf6ff">
+<text x="24" y="32" font-size="23" font-weight="700">Attention, inspected</text>
+<text x="24" y="56" font-size="13" fill="#bfd4eb">Average peak softmax weight · 80 random queries per dimension</text>
+<text x="24" y="93" font-size="14">d=4</text>
+<rect x="100" y="74" width="146.13" height="17" rx="3" fill="#718caa"/><text x="253.13" y="87" font-size="12">0.464</text>
+<rect x="100" y="96" width="80.48" height="17" rx="3" fill="#34d6b2"/><text x="187.48" y="109" font-size="12">0.256</text>
+<text x="24" y="143" font-size="14">d=16</text>
+<rect x="100" y="124" width="225.26" height="17" rx="3" fill="#718caa"/><text x="332.26" y="137" font-size="12">0.715</text>
+<rect x="100" y="146" width="78.15" height="17" rx="3" fill="#34d6b2"/><text x="185.15" y="159" font-size="12">0.248</text>
+<text x="24" y="193" font-size="14">d=64</text>
+<rect x="100" y="174" width="275.28" height="17" rx="3" fill="#718caa"/><text x="382.28" y="187" font-size="12">0.874</text>
+<rect x="100" y="196" width="76.61" height="17" rx="3" fill="#34d6b2"/><text x="183.61" y="209" font-size="12">0.243</text>
+<text x="24" y="243" font-size="14">d=256</text>
+<rect x="100" y="224" width="283.53" height="17" rx="3" fill="#718caa"/><text x="390.53" y="237" font-size="12">0.900</text>
+<rect x="100" y="246" width="76.51" height="17" rx="3" fill="#34d6b2"/><text x="183.51" y="259" font-size="12">0.243</text>
+<text x="500" y="59" font-size="14" font-weight="700">Causal mask</text>
+<rect x="505" y="78" width="57" height="57" rx="5" fill="#34d6b2" opacity="1.000"/><text x="516" y="111" font-size="15" fill="white">1.00</text>
+<rect x="567" y="78" width="57" height="57" rx="5" fill="#34d6b2" opacity="0.120"/><text x="578" y="111" font-size="15" fill="white">0.00</text>
+<rect x="629" y="78" width="57" height="57" rx="5" fill="#34d6b2" opacity="0.120"/><text x="640" y="111" font-size="15" fill="white">0.00</text>
+<rect x="505" y="140" width="57" height="57" rx="5" fill="#34d6b2" opacity="0.560"/><text x="516" y="173" font-size="15" fill="white">0.50</text>
+<rect x="567" y="140" width="57" height="57" rx="5" fill="#34d6b2" opacity="0.560"/><text x="578" y="173" font-size="15" fill="white">0.50</text>
+<rect x="629" y="140" width="57" height="57" rx="5" fill="#34d6b2" opacity="0.120"/><text x="640" y="173" font-size="15" fill="white">0.00</text>
+<rect x="505" y="202" width="57" height="57" rx="5" fill="#34d6b2" opacity="0.413"/><text x="516" y="235" font-size="15" fill="white">0.33</text>
+<rect x="567" y="202" width="57" height="57" rx="5" fill="#34d6b2" opacity="0.413"/><text x="578" y="235" font-size="15" fill="white">0.33</text>
+<rect x="629" y="202" width="57" height="57" rx="5" fill="#34d6b2" opacity="0.413"/><text x="640" y="235" font-size="15" fill="white">0.33</text>
+<text x="505" y="278" font-size="12" fill="#bfd4eb">Future positions: exact zero</text>
+<rect x="24" y="294" width="14" height="14" fill="#718caa"/><text x="46" y="306" font-size="13">Unscaled</text><rect x="155" y="294" width="14" height="14" fill="#34d6b2"/><text x="177" y="306" font-size="13">Scaled</text>
+</g></svg>
